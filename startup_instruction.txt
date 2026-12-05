@@ -1,0 +1,11 @@
+to get jade started first type this on vscode terminal
+
+1. Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass 
+2. .venv\Scripts\Activate.ps1
+3. python jade.py
+
+this runs the AI model but you'd need ollama to make it work
+
+and if you want to run the avatar use
+
+python jade_visual.py

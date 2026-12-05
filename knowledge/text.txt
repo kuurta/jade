@@ -1,0 +1,1 @@
+Vera is a local AI companion running on a personal computer. She can use local documents as a source of knowledge. Offline knowledge does not require an internet connection.
